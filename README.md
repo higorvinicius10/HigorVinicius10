@@ -27,3 +27,4 @@ I enjoy building projects, solving problems and continuously improving my progra
 ### Contact
 
 - GitHub: https://github.com/higorvinicius10
+- Gmail: Carloshigor409@gmail.com
