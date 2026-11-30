@@ -1,30 +1,37 @@
- Hi, I'm Higor! 👋
+# Hi, I'm Higor! 👋
 
-### Java Backend Developer | Spring Boot | SQL
+### ADS Student | Java Backend Development
 
-I'm an ADS student passionate about software development, currently focusing on Java Backend Development.
+I'm an Analysis and Systems Development (ADS) student from Brazil, focused on building backend applications with Java and Spring Boot.
 
-I enjoy building projects, solving problems and continuously improving my programming skills.
+I enjoy turning concepts into practical projects, learning software engineering fundamentals, and improving my problem-solving skills through hands-on development.
 
-### Technologies & Tools
+## 🚀 Featured Projects
 
-- Java
-- Spring Boot
-- Spring Security
-- SQL
-- PostgreSQL
-- Maven
-- Git & GitHub
-- REST APIs
+| Project | Description | Technologies |
+|---|---|---|
+| [JavaSpring](https://github.com/higorvinicius10/JavaSpring) | REST API for user and task management. | Java, Spring Boot, JPA, H2 |
+| [AutoStudio](https://github.com/higorvinicius10/Site-with-a-coding-vibe) | Responsive storefront for automotive products. | HTML, CSS, JavaScript |
+| [Bitcoin API Client](https://github.com/higorvinicius10/CONSULTA-DE-API-PUBLIC-Bitcoin-) | Java client that consumes a public cryptocurrency API. | Java, HttpClient, JSON |
+| [Java Task Board](https://github.com/higorvinicius10/board) | Command-line Kanban board applying object-oriented design. | Java, OOP, Collections |
 
-### Currently Learning
+## 🧰 Technologies & Tools
 
-- Advanced Java
-- Spring Boot
-- Software Architecture
-- Automated Testing
+- **Backend:** Java, Spring Boot, REST APIs
+- **Persistence:** Spring Data JPA, H2, SQL
+- **Security:** BCrypt password hashing; learning Spring Security and token-based authentication
+- **Build & Version Control:** Maven, Git, GitHub
+- **Currently improving:** automated testing, PostgreSQL, API documentation, and Docker
 
-### Contact
+## 🎯 Career Goal
 
-- GitHub: https://github.com/higorvinicius10
-- Gmail: Carloshigor409@gmail.com
+I'm looking for an internship opportunity in Java Backend Development where I can contribute, learn from experienced developers, and grow through real-world software projects.
+
+## 📫 Contact
+
+- GitHub: [@higorvinicius10](https://github.com/higorvinicius10)
+- Email: Carloshigor409@gmail.com
+
+---
+
+*Always learning, building, and improving.*
